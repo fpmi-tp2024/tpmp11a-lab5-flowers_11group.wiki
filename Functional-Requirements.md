@@ -20,8 +20,7 @@
 заказах.
 
 ## Диаграмма Use Case
-<img width="452" alt="Use Case Diagramm" src="https://drive.google.com/file/d/1A0OoHOdStn__1v35TR8Ve9TW1ttfMGr5/view?usp=sharing">
-**Use Case Diagramm**
+![Use Case Diagramm](https://github.com/fpmi-tp2024/tpmp11a-lab5-flowers_11group/blob/master/imgs/%D0%94%D0%B8%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B0_%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%D0%BE%D0%B2_%D0%B8%D1%81%D0%BF%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F.jpg)
 
 **Текстовый сценарий получения информации с помощью оператора Select:**
 * Сотрудник магазина запрашивает информацию о заказах с помощью оператора Select и выбирает, какую информацию ему необходимо получить
